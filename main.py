@@ -1,6 +1,6 @@
 import os
 
-LINE = "Doomsday is April 1st, 2027. God reads the patch notes for humanity, says 'this is a joke, right?', and deletes the save."
+LINE = "Doomsday: Friday the 13th, June 2026. A cat finally catches the red dot, and reality, having no backup plan, simply stops."
 
 
 def main():
